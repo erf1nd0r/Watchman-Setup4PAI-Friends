@@ -1,0 +1,13 @@
+[
+  "trigger",
+  "C:\\path\\to\\PAI-Friends",
+  {
+    "name": "sync-to-github",
+    "expression": ["allof",
+      ["not", ["dirname", ".git"]],
+      ["not", ["dirname", ".watchman"]],
+      ["not", ["dirname", ".obsidian"]]
+    ],
+    "command": ["powershell.exe", "-ExecutionPolicy", "Bypass", "-File", "C:\\path\\to\\PAI-Friends\\.watchman\\sync-to-github.ps1"]
+  }
+]

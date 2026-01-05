@@ -1,0 +1,13 @@
+[
+  "trigger",
+  "/path/to/PAI-Friends",
+  {
+    "name": "sync-to-github",
+    "expression": ["allof",
+      ["not", ["dirname", ".git"]],
+      ["not", ["dirname", ".watchman"]],
+      ["not", ["dirname", ".obsidian"]]
+    ],
+    "command": ["/path/to/PAI-Friends/.watchman/sync-to-github.sh"]
+  }
+]
